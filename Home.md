@@ -12,7 +12,7 @@ If you're making 3D models in blender use an orthographic camera set to look dow
 
 The models should all have the sun casting a shadow from the left perpendicular to the camera direction, for the sun angle, idk, something around 45deg. I will adjust this if the shadow seems too long for the entity.
 
-*ground plane: object properties > cycles setting > uncheck camera ray visibility, check shadow cater*
+*ground plane: object properties > cycles setting > uncheck camera ray visibility, check shadow catcher*
 
 *sunlamp: object data > size > set to 0 for a sharp shadow*
 
