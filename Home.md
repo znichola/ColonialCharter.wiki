@@ -48,7 +48,7 @@ We need to focus on this shit, which will be the same for the normal res image a
 
 ![image shift](https://github.com/zinovic/ColonialCharter/blob/master/src_graphics/allignment/coms-dish%20alignment%20example/coms-dish-alignment.png)
 
-The numbers to focus on are a bit hard to read in blue, basically you need to figure out the centre of the image and the footprint you want the entity to have, then where you want the centre to end up and measure the distance travelled. For whatever reason, down is negative and left is positive. 
+The numbers to focus on are a bit hard to read in blue, basically, you need to figure out the centre of the image and the footprint you want the entity to have, then where you want the centre to end up and measure the distance travelled. For whatever reason, down is negative and left is positive. 
 
 Here is another example, figuring out the shift for the shadow. 
 
@@ -62,9 +62,9 @@ In photoshop use this to setup nice guides which indicate the centre of the imag
 
 ### Animation
 
-This stuff is fairly self explanitory, only quirk is figuring out working visualisations (which I am still figuring out).
+This stuff is fairly self-explanatory, the only quirk is figuring out working visualisations (which I am still figuring out).
 
-To generate sprite sheets use [this](https://github.com/bogdanrybak/spritesheet-generator) script. Make sure your frames are in the animation time-line, you can generate the animation frames quickly form the layers in your image. 
+To generate sprite sheets use [this](https://github.com/bogdanrybak/spritesheet-generator) script. Make sure your frames are in the animation timeline, you can generate the animation frames quickly form the layers in your image. 
 
 
 ### Questions?
